@@ -91,12 +91,6 @@ variable "boot_type" {
   }
 }
 
-variable "bootscript_id" {
-  type        = string
-  description = "ID of the bootscript to use (set boot_type to bootscript)."
-  default     = null
-}
-
 variable "state" {
   type        = string
   description = "State of the server. Default to 'started'. Possible values are: 'started', 'stopped' or 'standby'."
